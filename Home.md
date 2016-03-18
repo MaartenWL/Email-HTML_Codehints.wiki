@@ -1,6 +1,6 @@
 Welcome to the Spike_EmailHTML_Codehints wiki!
 
-This extension adds codehinting for:
+This extension adds codehinting in the **Brackets Editor** for:
 - Code hinting for general HTML (HTML5) tags and attributes
 - On top to that: code hinting for email related HTML tags and attributes
 
